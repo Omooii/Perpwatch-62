@@ -4,6 +4,13 @@ A liquidation-risk monitor for perpetual futures traders, on Even G2 smart glass
 
 Built for the **Even Realities "Heads Up" Hackathon** (DoraHacks, 23–29 Nov 2026), **Crypto & DeFi** track. Solo entry by Abi Tatang.
 
+## Demo
+
+- **Video (91s):** https://youtu.be/VQGLBMEkRKs
+- **Live demo (companion page):** https://omooii.github.io/Perpwatch-62/ — set any Hyperliquid address to watch; the lens UI itself runs in the Even Hub simulator (`npm run simulate`).
+
+The live demo is the built output in `docs/` (GitHub Pages), built with `npm run build`.
+
 ## What it shows (576×288 monochrome lens)
 
 - **Positions** — every open position: side, leverage, entry, mark, unrealised PnL, and **distance to liquidation as the hero number**. Brightness encodes risk: bright = safe, dim + `!` glyph = close to liquidation.
